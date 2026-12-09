@@ -6,6 +6,14 @@
   <meta name="theme-color" content="#872c25">
   <meta name="description" content="Nikhil and Akhila's wedding reception invitation.">
   <title>Nikhil &amp; Akhila | Wedding Reception</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://akhila-nikhil.vercel.app/">
+  <meta property="og:title" content="Nikhil &amp; Akhila | Wedding Reception">
+  <meta property="og:description" content="Nikhil and Akhila's wedding reception invitation.">
+  <meta property="og:image" content="https://akhila-nikhil.vercel.app/card-page-1.png">
+  <meta property="og:image:alt" content="Wedding reception invitation for Nikhil and Akhila">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://akhila-nikhil.vercel.app/card-page-1.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,500;1,600&display=swap" rel="stylesheet">
@@ -13,58 +21,56 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#invitation">Skip to invitation</a>
+  <a class="skip-link" href="#invitation" data-i18n="skipLink">Skip to invitation</a>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Nikhil and Akhila, back to top">N <span>&amp;</span> A</a>
-    <nav aria-label="Main navigation">
-      <a href="#invitation">Invitation</a>
-      <a href="#details">Details</a>
-      <a class="nav-rsvp" href="#rsvp">RSVP <span aria-hidden="true">↗</span></a>
+    <a class="brand" href="#top" aria-label="Nikhil and Akhila, back to top" data-i18n-aria-label="brandLabel">N <span>&amp;</span> A</a>
+    <nav aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+      <a href="#invitation" data-i18n="navInvitation">Invitation</a>
+      <a href="#details" data-i18n="navDetails">Details</a>
+      <a class="nav-rsvp" href="#rsvp"><span data-i18n="navRsvp">RSVP</span> <span aria-hidden="true">↗</span></a>
     </nav>
+    <div class="language-switch" role="group" aria-label="Select language" data-i18n-aria-label="languageSelector">
+      <a href="#eng" lang="en" data-language="eng" data-i18n="englishLanguage">English</a>
+      <a href="#mar" lang="mr" data-language="mar" data-i18n="marathiLanguage">मराठी</a>
+    </div>
   </header>
 
   <main id="top">
-    <section class="cover-section" aria-label="Wedding invitation cover">
+    <section class="cover-section" aria-label="Wedding invitation cover" data-i18n-aria-label="coverLabel">
       <!-- <div class="cover-intro entrance">
         <span class="eyebrow light">THE WEDDING RECEPTION ON</span>
         <span class="intro-line" aria-hidden="true"></span>
         <span class="cover-date">26 . 02 . 2027</span>
       </div> -->
       <div class="cover-frame entrance">
-        <img src="card-page-1.png" width="2400" height="2400" alt="Invitation cover: Nikhil and Akhila, Friday, 26th February 2027.">
+        <img src="card-page-1.png" width="2400" height="2400" alt="Invitation cover: Nikhil and Akhila, Friday, 26th February 2027." data-i18n-alt="coverImageAlt">
       </div>
-      <a class="scroll-cue entrance" href="#invitation"><span>VIEW THE INVITATION</span><span aria-hidden="true">↓</span></a>
+      <a class="scroll-cue entrance" href="#invitation"><span data-i18n="viewInvitation">VIEW THE INVITATION</span><span aria-hidden="true">↓</span></a>
     </section>
 
     <section class="invitation-section" id="invitation">
       <div class="section-heading reveal">
-        <span class="eyebrow">WITH LOVE &amp; REGARDS</span>
-        <h1>The invitation</h1>
+        <span class="eyebrow" data-i18n="withLove">WITH LOVE &amp; REGARDS</span>
+        <h1 data-i18n="invitationHeading">The invitation</h1>
         <span class="heading-ornament" aria-hidden="true">✦</span>
       </div>
       <div class="invitation-frame reveal">
         <img src="card-page-2.png" width="2400" height="2400" alt="" aria-hidden="true">
       </div>
       <details class="transcript reveal" id="transcript">
-        <summary>Read the invitation <span aria-hidden="true">+</span></summary>
+        <summary><span data-i18n="readInvitation">Read the invitation</span><span aria-hidden="true">+</span></summary>
         <div class="transcript-content">
-          <p>|| Shri Siddheshwara Prasanna ||</p>
-          <p>With profound joy and heartfelt reverence,<br>
-            we cordially invite you and your<br>
-            esteemed family to grace the auspicious wedding reception<br>
-            of our beloved son and bless the newlywed couple.</p>
-          <p>As two families unite in a beautiful bond of love, harmony and togetherness,<br>
-            we humbly seek the honour of your gracious presence<br>
-            and blessings as we celebrate this cherished<br>
-            new beginning.</p>
-          <p><strong class="name">Nikhil</strong><br>S/o Ranjana &amp; Kailash Khule</p>
-          <p>with</p>
-          <p><strong class="name">Akhila</strong><br>D/o Geetha &amp; Vasanth Shetty</p>
-          <h2>Wedding Reception</h2>
-          <p>FRIDAY<br>26<sup>th</sup><br>FEB-2027</p>
-          <p>THE<br>THARAVADU MANE<br>Byalkere Rd, Yelahanka, Bengaluru,<br>Jarakbandekaval, Karnataka – 560089</p>
-          <p>From<br>06.30 pm<br>onwards</p>
-          <p>With Love &amp; Regards,<br>The Khule &amp; Shetty Families</p>
+          <p data-i18n="invocation">|| Shri Siddheshwara Prasanna ||</p>
+          <p data-i18n-html="invitationOpening">With profound joy and heartfelt reverence,<br>we cordially invite you and your<br>esteemed family to grace the auspicious wedding reception<br>of our beloved son and bless the newlywed couple.</p>
+          <p data-i18n-html="invitationFamilies">As two families unite in a beautiful bond of love, harmony and togetherness,<br>we humbly seek the honour of your gracious presence<br>and blessings as we celebrate this cherished<br>new beginning.</p>
+          <p><strong class="name" data-i18n="groomName">Nikhil</strong><br><span data-i18n="groomParents">S/o Ranjana &amp; Kailash Khule</span></p>
+          <p data-i18n="with">with</p>
+          <p><strong class="name" data-i18n="brideName">Akhila</strong><br><span data-i18n="brideParents">D/o Geetha &amp; Vasanth Shetty</span></p>
+          <h2 data-i18n="receptionTitle">Wedding Reception</h2>
+          <p data-i18n-html="receptionDate">FRIDAY<br>26<sup>th</sup><br>FEB-2027</p>
+          <p data-i18n-html="venueAddress">THE<br>THARAVADU MANE<br>Byalkere Rd, Yelahanka, Bengaluru,<br>Jarakbandekaval, Karnataka – 560089</p>
+          <p data-i18n-html="receptionTime">From<br>06.30 pm<br>onwards</p>
+          <p data-i18n-html="familiesSignoff">With Love &amp; Regards,<br>The Khule &amp; Shetty Families</p>
         </div>
       </details>
     </section>
@@ -72,56 +78,56 @@
     <section class="details-section" id="details">
       <div class="details-inner reveal">
         <div class="details-copy">
-          <span class="eyebrow">THE CELEBRATION</span>
-          <h2>Join us for the<br><em>reception.</em></h2>
+          <span class="eyebrow" data-i18n="celebrationEyebrow">THE CELEBRATION</span>
+          <h2 data-i18n-html="celebrationHeading">Join us for the<br><em>reception.</em></h2>
           <span class="rule" aria-hidden="true"></span>
-          <p class="details-date">Friday, 26th February 2027 <span> · </span> From 06.30 pm onwards</p>
-          <p class="venue-name">THE THARAVADU MANE</p>
-          <p class="address">Byalkere Rd, Yelahanka, Bengaluru,<br>Jarakbandekaval, Karnataka – 560089</p>
+          <p class="details-date"><span data-i18n="eventDate">Friday, 26th February 2027</span> <span aria-hidden="true"> · </span> <span data-i18n="eventTime">From 06.30 pm onwards</span></p>
+          <p class="venue-name" data-i18n="venueName">THE THARAVADU MANE</p>
+          <p class="address" data-i18n-html="venueAddressShort">Byalkere Rd, Yelahanka, Bengaluru,<br>Jarakbandekaval, Karnataka – 560089</p>
           <div class="button-row">
-            <a class="button button-dark" id="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=THE%20THARAVADU%20MANE%2C%20Byalkere%20Rd%2C%20Yelahanka%2C%20Bengaluru%2C%20Jarakbandekaval%2C%20Karnataka%20%E2%80%93%20560089" target="_blank" rel="noopener noreferrer">Open in Maps <span aria-hidden="true">↗</span></a>
-            <button class="text-button" type="button" id="copy-address">Copy venue address <span aria-hidden="true">↗</span></button>
+            <a class="button button-dark" id="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=THE%20THARAVADU%20MANE%2C%20Byalkere%20Rd%2C%20Yelahanka%2C%20Bengaluru%2C%20Jarakbandekaval%2C%20Karnataka%20%E2%80%93%20560089" target="_blank" rel="noopener noreferrer"><span data-i18n="openMaps">Open in Maps</span> <span aria-hidden="true">↗</span></a>
+            <button class="text-button" type="button" id="copy-address"><span data-i18n="copyAddress">Copy venue address</span> <span aria-hidden="true">↗</span></button>
           </div>
           <p class="feedback" id="address-feedback" role="status"></p>
         </div>
-        <div class="date-tile" aria-label="Friday 26 February 2027">
-          <span>FRIDAY</span><strong>26</strong><span>FEBRUARY</span><small>2027</small>
+        <div class="date-tile" aria-label="Friday 26 February 2027" data-i18n-aria-label="dateTileLabel">
+          <span data-i18n="friday">FRIDAY</span><strong data-i18n="dayNumber">26</strong><span data-i18n="february">FEBRUARY</span><small data-i18n="year">2027</small>
           <span class="tile-ornament" aria-hidden="true">✦</span>
         </div>
       </div>
       <div class="utility-bar reveal">
-        <div><span class="eyebrow">SAVE THE DATE</span><p>Add the reception to your calendar.</p></div>
+        <div><span class="eyebrow" data-i18n="saveDate">SAVE THE DATE</span><p data-i18n="addToCalendar">Add the reception to your calendar.</p></div>
         <div class="utility-actions">
-          <a class="outline-button" id="google-calendar" target="_blank" rel="noopener noreferrer">Google Calendar <span aria-hidden="true">↗</span></a>
-          <button class="outline-button" id="download-calendar" type="button">Download .ics <span aria-hidden="true">↓</span></button>
+          <a class="outline-button" id="google-calendar" target="_blank" rel="noopener noreferrer"><span data-i18n="googleCalendar">Google Calendar</span> <span aria-hidden="true">↗</span></a>
+          <button class="outline-button" id="download-calendar" type="button"><span data-i18n="downloadCalendar">Download .ics</span> <span aria-hidden="true">↓</span></button>
         </div>
-        <p class="calendar-note">The invitation does not specify an end time.</p>
+        <p class="calendar-note" data-i18n="calendarNote">The invitation does not specify an end time.</p>
       </div>
     </section>
 
     <section class="rsvp-section" id="rsvp">
       <div class="rsvp-inner reveal">
         <div class="rsvp-intro">
-          <span class="eyebrow light">YOUR RESPONSE</span>
-          <h2>Kindly<br><em>RSVP.</em></h2>
-          <p>Please send us your response.</p>
-          <p class="rsvp-note">Your response will be saved for the hosts.</p>
+          <span class="eyebrow light" data-i18n="yourResponse">YOUR RESPONSE</span>
+          <h2 data-i18n-html="rsvpHeading">Kindly<br><em>RSVP.</em></h2>
+          <p data-i18n="rsvpPrompt">Please send us your response.</p>
+          <p class="rsvp-note" data-i18n="rsvpNote">Your response will be saved for the hosts.</p>
           <span class="rsvp-star" aria-hidden="true">✳</span>
         </div>
         <form id="rsvp-form">
           <div class="form-grid">
-            <label class="field">Your name <input name="name" autocomplete="name" required maxlength="120"></label>
-            <label class="field">Number of guests <input name="guests" type="number" min="1" max="100" step="1" required value="1"></label>
+            <label class="field"><span data-i18n="yourName">Your name</span> <input name="name" autocomplete="name" required maxlength="120"></label>
+            <label class="field"><span data-i18n="guestCount">Number of guests</span> <input name="guests" type="number" min="1" max="100" step="1" required value="1"></label>
           </div>
           <fieldset>
-            <legend>Will you be attending?</legend>
+            <legend data-i18n="attendingQuestion">Will you be attending?</legend>
             <div class="radio-row">
-              <label><input type="radio" name="attendance" value="accepting" required> Joyfully accepting</label>
-              <label><input type="radio" name="attendance" value="declining"> Regretfully declining</label>
+              <label><input type="radio" name="attendance" value="accepting" required> <span data-i18n="accepting">Joyfully accepting</span></label>
+              <label><input type="radio" name="attendance" value="declining"> <span data-i18n="declining">Regretfully declining</span></label>
             </div>
           </fieldset>
-          <label class="field">Message <span>(optional)</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
-          <button class="button button-cream" type="submit">Submit RSVP <span aria-hidden="true">↗</span></button>
+          <label class="field"><span data-i18n="messageLabel">Message</span> <span data-i18n="optional">(optional)</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
+          <button class="button button-cream" type="submit"><span data-i18n="submitRsvp">Submit RSVP</span> <span aria-hidden="true">↗</span></button>
           <p class="form-feedback" id="rsvp-feedback" role="status"></p>
         </form>
       </div>
@@ -129,10 +135,10 @@
   </main>
 
   <footer>
-    <div><span class="footer-brand">N <i>&amp;</i> A</span><p>Friday, 26th February 2027</p></div>
-    <button class="footer-link" id="copy-page" type="button">Copy page link <span aria-hidden="true">↗</span></button>
+    <div><span class="footer-brand">N <i>&amp;</i> A</span><p data-i18n="eventDate">Friday, 26th February 2027</p></div>
+    <button class="footer-link" id="copy-page" type="button"><span data-i18n="copyPageLink">Copy page link</span> <span aria-hidden="true">↗</span></button>
     <p class="footer-feedback" id="page-feedback" role="status"></p>
-    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    <a class="back-top" href="#top" data-i18n="backToTop">BACK TO TOP ↑</a>
   </footer>
 </body>
 </html>
