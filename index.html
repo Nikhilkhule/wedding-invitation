@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#872c25">
+  <meta name="description" content="Nikhil and Akhila's wedding reception invitation.">
+  <title>Nikhil &amp; Akhila | Wedding Reception</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#invitation">Skip to invitation</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Nikhil and Akhila, back to top">N <span>&amp;</span> A</a>
+    <nav aria-label="Main navigation">
+      <a href="#invitation">Invitation</a>
+      <a href="#details">Details</a>
+      <a class="nav-rsvp" href="#rsvp">RSVP <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="cover-section" aria-label="Wedding invitation cover">
+      <!-- <div class="cover-intro entrance">
+        <span class="eyebrow light">THE WEDDING RECEPTION ON</span>
+        <span class="intro-line" aria-hidden="true"></span>
+        <span class="cover-date">26 . 02 . 2027</span>
+      </div> -->
+      <div class="cover-frame entrance">
+        <img src="card-page-1.png" width="2400" height="2400" alt="Invitation cover: Nikhil and Akhila, Friday, 26th February 2027.">
+      </div>
+      <a class="scroll-cue entrance" href="#invitation"><span>VIEW THE INVITATION</span><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="invitation-section" id="invitation">
+      <div class="section-heading reveal">
+        <span class="eyebrow">WITH LOVE &amp; REGARDS</span>
+        <h1>The invitation</h1>
+        <span class="heading-ornament" aria-hidden="true">✦</span>
+      </div>
+      <div class="invitation-frame reveal">
+        <img src="card-page-2.png" width="2400" height="2400" alt="" aria-hidden="true">
+      </div>
+      <details class="transcript reveal" id="transcript">
+        <summary>Read the invitation <span aria-hidden="true">+</span></summary>
+        <div class="transcript-content">
+          <p>|| Shri Siddheshwara Prasanna ||</p>
+          <p>With profound joy and heartfelt reverence,<br>
+            we cordially invite you and your<br>
+            esteemed family to grace the auspicious wedding reception<br>
+            of our beloved son and bless the newlywed couple.</p>
+          <p>As two families unite in a beautiful bond of love, harmony and togetherness,<br>
+            we humbly seek the honour of your gracious presence<br>
+            and blessings as we celebrate this cherished<br>
+            new beginning.</p>
+          <p><strong class="name">Nikhil</strong><br>S/o Ranjana &amp; Kailash Khule</p>
+          <p>with</p>
+          <p><strong class="name">Akhila</strong><br>D/o Geetha &amp; Vasanth Shetty</p>
+          <h2>Wedding Reception</h2>
+          <p>FRIDAY<br>26<sup>th</sup><br>FEB-2027</p>
+          <p>THE<br>THARAVADU MANE<br>Byalkere Rd, Yelahanka, Bengaluru,<br>Jarakbandekaval, Karnataka – 560089</p>
+          <p>From<br>06.30 pm<br>onwards</p>
+          <p>With Love &amp; Regards,<br>The Khule &amp; Shetty Families</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="details-section" id="details">
+      <div class="details-inner reveal">
+        <div class="details-copy">
+          <span class="eyebrow">THE CELEBRATION</span>
+          <h2>Join us for the<br><em>reception.</em></h2>
+          <span class="rule" aria-hidden="true"></span>
+          <p class="details-date">Friday, 26th February 2027 <span> · </span> From 06.30 pm onwards</p>
+          <p class="venue-name">THE THARAVADU MANE</p>
+          <p class="address">Byalkere Rd, Yelahanka, Bengaluru,<br>Jarakbandekaval, Karnataka – 560089</p>
+          <div class="button-row">
+            <a class="button button-dark" id="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=THE%20THARAVADU%20MANE%2C%20Byalkere%20Rd%2C%20Yelahanka%2C%20Bengaluru%2C%20Jarakbandekaval%2C%20Karnataka%20%E2%80%93%20560089" target="_blank" rel="noopener noreferrer">Open in Maps <span aria-hidden="true">↗</span></a>
+            <button class="text-button" type="button" id="copy-address">Copy venue address <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="feedback" id="address-feedback" role="status"></p>
+        </div>
+        <div class="date-tile" aria-label="Friday 26 February 2027">
+          <span>FRIDAY</span><strong>26</strong><span>FEBRUARY</span><small>2027</small>
+          <span class="tile-ornament" aria-hidden="true">✦</span>
+        </div>
+      </div>
+      <div class="utility-bar reveal">
+        <div><span class="eyebrow">SAVE THE DATE</span><p>Add the reception to your calendar.</p></div>
+        <div class="utility-actions">
+          <a class="outline-button" id="google-calendar" target="_blank" rel="noopener noreferrer">Google Calendar <span aria-hidden="true">↗</span></a>
+          <button class="outline-button" id="download-calendar" type="button">Download .ics <span aria-hidden="true">↓</span></button>
+        </div>
+        <p class="calendar-note">The invitation does not specify an end time.</p>
+      </div>
+    </section>
+
+    <section class="rsvp-section" id="rsvp">
+      <div class="rsvp-inner reveal">
+        <div class="rsvp-intro">
+          <span class="eyebrow light">YOUR RESPONSE</span>
+          <h2>Kindly<br><em>RSVP.</em></h2>
+          <p>Please send us your response.</p>
+          <p class="rsvp-note">Your response will be saved for the hosts.</p>
+          <span class="rsvp-star" aria-hidden="true">✳</span>
+        </div>
+        <form id="rsvp-form">
+          <div class="form-grid">
+            <label class="field">Your name <input name="name" autocomplete="name" required maxlength="120"></label>
+            <label class="field">Number of guests <input name="guests" type="number" min="1" max="100" step="1" required value="1"></label>
+          </div>
+          <fieldset>
+            <legend>Will you be attending?</legend>
+            <div class="radio-row">
+              <label><input type="radio" name="attendance" value="accepting" required> Joyfully accepting</label>
+              <label><input type="radio" name="attendance" value="declining"> Regretfully declining</label>
+            </div>
+          </fieldset>
+          <label class="field">Message <span>(optional)</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
+          <button class="button button-cream" type="submit">Submit RSVP <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="rsvp-feedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><span class="footer-brand">N <i>&amp;</i> A</span><p>Friday, 26th February 2027</p></div>
+    <button class="footer-link" id="copy-page" type="button">Copy page link <span aria-hidden="true">↗</span></button>
+    <p class="footer-feedback" id="page-feedback" role="status"></p>
+    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Reception//Invitation//EN
+BEGIN:VEVENT
+UID:nikhil-akhila-20270226@wedding-invitation
+DTSTAMP:20261209T140128Z
+DTSTART:20270226T130000Z
+SUMMARY:Nikhil & Akhila - Wedding Reception
+LOCATION:THE THARAVADU MANE\, Byalkere Rd\, Yelahanka\, Bengaluru\, Jarakba
+ ndekaval\, Karnataka – 560089
+END:VEVENT
+END:VCALENDAR

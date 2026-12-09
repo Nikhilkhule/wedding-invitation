@@ -1,0 +1,15 @@
+RSVP setup for Vercel
+
+1. Upload the invitation files, including api/rsvp.js and package.json,
+   to your GitHub repository. Do not upload the bin or obj folders.
+2. Import the repository into Vercel. Use the "Other" framework preset.
+3. In the Vercel project, open Storage, create a private Blob store, and
+   connect it to the project. Vercel supplies the credentials to the server
+   function; do not put credentials in the repository or browser code.
+4. Deploy or redeploy the project after connecting the store.
+5. Submit a test RSVP on the deployed site. In the Blob store dashboard,
+   open the rsvps folder to view or download each JSON response.
+
+Each RSVP is a separate JSON file, not a local file or a database.
+The form works on the deployed site, not when index.html is opened directly.
+Blob usage and costs depend on your Vercel plan.
